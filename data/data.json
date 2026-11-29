@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T12:46:43.389373+00:00",
+  "updatedAt": "2026-11-29T21:01:44.888087+00:00",
   "market": {
     "cards": [
       {
@@ -29,8 +29,8 @@
       },
       {
         "name": "원달러환율",
-        "value": 1333.9,
-        "change": -0.72
+        "value": 1332.98,
+        "change": -0.79
       },
       {
         "name": "KOSPI",
@@ -677,7 +677,7 @@
               1342.65,
               1342.97,
               1343.53,
-              1333.9
+              1332.98
             ]
           }
         ]
@@ -901,31 +901,31 @@
     "AVGO": [
       {
         "type": "negative",
-        "title": "What Broadcom Stock's Google Chip Order Cut Means For Shareholders",
+        "title": "Why Is Broadcom Stock Falling on Wednesday?",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMTNoT0c2MEFQeU4zcGFrNDRZSFZyRWNnRnh2V2dPVTUwTW9sc09XdWlqSTFOMS1zLXo3dG8ySnEtaDdhdEw1NC00bFVGTjZ2MUxfSmY4bGplX1RUU2hUenJUN21vZ1FsMVVPN0tZa2o3VWFVQUstWU5DSi1FdXBwLVVodU1CTEdSQ2J3TFhvc0VDdWowRVVySFRwV1R6d1dPV0VKdTdsdTE?oc=5",
+        "date": "11/25 23:01"
+      },
+      {
+        "type": "neutral",
+        "title": "Prediction: This Is What Will Happen to Broadcom’s Stock Price in December",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNYmxJYkZvdWJFZ0dEaWViQjFjRnF4b2NIRXZPTlNwdGc5MVJnSkxjekNCVEVQMFNVaTNZM3ROLVN4QVVVZHdBMTFDY2pudk43bk1aV0lCZVVYeURlb3o2SmNZQ3hVeF9CTUtOVWcyaGFpQVYxU1lIaVB3Ni1TaVVyaVR4dm5YMkpMdU94dmlmUFJTeFNJampDcGstTEZ0dGM?oc=5",
-        "date": "11/28 05:10"
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRmNvRGs2aGZCSHZlMlRWMnk0MVRxaVhDRVNFNVVwcnI2V3AzUGFNMC1HSF9MNk1JMTBENmR6WklOdURtZGd5cjZrZUhSNGZ5WUhOMWxZSk5jcEtuVWZNc3FUM2Nvd0V5dUJaSlNDLTBaSWxiTHNPcVhmc2hveEx5SlFRRC1Ha2ppSEtNZGk1TTA3enltNEJmTkU4YUZib1FhVnh4NzRn?oc=5",
+        "date": "11/24 20:20"
       },
       {
         "type": "neutral",
-        "title": "Marvell Stock Heads Into Tuesday’s Earnings on Pace for Its Worst November Since 2000",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ0VjX092RkFkRlpVaUd2X2NGMGlDcFBXYlpKVGN4YURTN1hwc1ZQc2I2WU8yT3J0ODQ1NXJ2ZlU0by1fbkZHNFkzUUJwcmxXcWNCLXBXZ1JTc2FObl9xbTVOdDVMOWFfX1VDVGtqc2hJd0lTekJmZmdJLTVfT1pVelBONTUzYTA5ZGc5MktzbzBkWHc1cktxQlVXdHBZZUlDMVI3aUpIMjg2X1d0aWJKbVNXUXYzdGNpS1I0bDVLMHRWWU1OQnZB?oc=5",
-        "date": "11/28 22:17"
+        "title": "Broadcom Bought $1 Billion Worth of Anthropic’s IPO, and It Has Tens of Billions More Riding on Its Success.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUXRCdVZpWEpOWmFoY01TWW5faGI4SHlSTHc2SFEzMEhfdS1ucjltcUpzejRzTlNIakFvMEotbEpxYTlMLWxSbjRQaHhBOGM3a0dBdW0zRWdDLWJSS1lZTjJxcXI2aHJPNEVDYmFVcjVPWEwtanRrSVNfQ1ZCYjJIMDVRaDRaSlBqRk5YaC10VFZ6eTc3bU9wZVlVWG1UN1JhUWFYRUJnSVM1QlhsdTdJMXZ4eXRzcVFvcktqYW9TZnpsZnQ4MUtOSk8yUQ?oc=5",
+        "date": "11/25 20:00"
       },
       {
-        "type": "neutral",
-        "title": "Broadcom: The Google Scare Is Overdone",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdUF3VUlRdS04S09Pd1UwaWlMaXdtX2gyREFGQ1MyTmNEa19tT2J6MnctTEl5ejZqdjFaMkhfdVhMVTdzSV9KTFBQVFpBZlQza05fenQzWVdCWlMzWndoOXhFci0xNUJqdmJsVUVEaU12anR1cTlLcktQWTBMVTRIY3EwTTk?oc=5",
-        "date": "11/26 18:37"
-      },
-      {
-        "type": "neutral",
-        "title": "Goldman Sachs resets Broadcom’s 12-month price target before earnings",
-        "publisher": "TheStreet",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNRC1uRkRDRG1yZFU4VGw1VjhVVHk1ZEVadWdrMnY3THUwS1JPekpUcDNjdW5fUnlNd3BySkN4VllmZmpVSWNpZFo3NE5RaFRvenlUWGw3ZmZRRTM1X1JuRVVncXR0U052dVlOTFU1TENpcEk0cXJBU1hVXzBKTHYzMnZGM1R6WldpcHFvT3FDdm5yOHIxaV9rNDBHd3Z6cVo2VGVyR0k5azdrT2VZMXVUUW1wT3FYTGNFNDZZcXFkd1VUV2hfSDN0a1FoVEY?oc=5",
-        "date": "11/27 01:33"
+        "type": "positive",
+        "title": "Broadcom Stock Could Have 70% Upside, Analysts Say. What AVGO’s Valuation Reveals.",
+        "publisher": "Barchart.com",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcU12d00yZVNmZjZIb0JjZmlGb3NpUUl0RGhNUEdYLS01TTJ4R1NoYmNWcElseFlTZy0zYm1hQm9kM1lyN3R1ZE5DNkJQdmE3ZXNwa0lxT09BYkJVQUVPWV9zN2x1cVhLaEZwZC00VGVqVlh2Y1EtUl9IcUltNUEyMVR4MFMtZmhWNFlIR2tlZjhMZnZabDV0YlM5X3ptRlF5VnhQZFhqTmVITXRJOUJRLXFaMmtjVjE1VmFiQjN3?oc=5",
+        "date": "11/25 05:10"
       }
     ],
     "BE": [
@@ -937,18 +937,18 @@
         "date": "11/25 16:10"
       },
       {
+        "type": "neutral",
+        "title": "What Changed For Bloom Energy Stock, And What Did Not?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVXJ2UHc1a1VXME1KaVpXdVpRQnQ0TlEzRF9PdEZOU3ltbXNBLWpFVGktMGtBTUJLSWJhUzlTMDhib1hUdzJPV1pCaEpSVnNqTEV0cGoxWFF0eElhS3ZabVNqWmlMdmtEZ1ZZNmhyck5wTmZ1SjJnWFVXVjN3Rkt4cm1uU0FPaGM4ZlRHZVlLUUVLVDZiM1FxTVdLVzEtdGNJZHMtZzh5dkhscXlTQnREYg?oc=5",
+        "date": "11/12 17:00"
+      },
+      {
         "type": "positive",
         "title": "BE Stock Slumps After AI-Driven Gains: This Analyst Sees ‘An Attractive Entry Point’",
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSXY2SmNaeXJLd2NyYWV5cXFuamVWOUhJWEpzWTFwU1JrVm56NEN5ZEZXNklET0R6WlZ6R05FYlBWM2E1ajNvM2VqdGxtNnZvNGc1M1NXVVZUTzZyMm5wM2c2anhCOE1iWF9qRW54VnB2UlkwVlBjcW9HTHBONHJIY0hVajlwcjJrTXJ4OG5yRmprdGRaNVBRaw?oc=5",
         "date": "11/25 12:53"
-      },
-      {
-        "type": "positive",
-        "title": "Why Bloom Energy (BE) Stock Is Up Today",
-        "publisher": "Quiver Quantitative",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQY3d2dEMxemdJQkhLS1VIUVNaSFozamxpSjF2S0ppQXVVbWw2MVFUUTlxOXYzd3Q4ZW1zZDVuTzFaQ0ItclRNYW9SQjFvdmNDdmZvYjE0Rm91c1l5Q25kNnhZeFc0cGx0YWRiSlB3Q1lRNXJBc05ERnF0SXhTU3FmdnpB?oc=5",
-        "date": "11/24 03:31"
       },
       {
         "type": "neutral",
@@ -961,31 +961,31 @@
     "GOOGL": [
       {
         "type": "neutral",
-        "title": "Alphabet Stock Slips: What's Going On?",
-        "publisher": "Benzinga",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONzV3WFpHQl90VnFfWjdzeTQ5VVNhMkVaNVFzTHZfZWE4VGd6UFNzNHF0Y2JsbkJqMVNod05lLWZIUlVXUEtKY0ctQ2kycXRwSVVscVpvcjhlNlplXzhkYVlKbHd6ZmJ0UWFXLTNHSEpBbXkyVFFkWFdXN01TT054SUNndVNJbW9uT2lOLTZJTlQ3Vlh2d1VNbU5lRVc?oc=5",
-        "date": "11/26 01:12"
+        "title": "What Does Alphabet (GOOGL) Need To Prove After The Air Force Cloud Breach?",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDAxWkxlMzZsOW5RVmxldklXYkJvUldtSUFxS2UzQ2xoQXhpa0FpTzg3Yjc0NldfV3RUMDkzVzBMVXFIdnduWG5hVTI5ZXo0Q3lDT1ZqM0gwQWhVTEkzbnd3by1yN0lBOTdNTDh6dE8tSjJnRFUwWE10OVNMZlAzUERMNnMxMkl0NXZDNWVSZVJVVzlraEFmcWVR?oc=5",
+        "date": "11/28 03:10"
       },
       {
         "type": "negative",
-        "title": "Alphabet Drops 15% in a Year: Buy, Sell or Hold the Stock?",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYmlnU19DWTJQamN1ak1BdVRKMk92eXFULU1vQnpqNm0wRldFX0pIeUJYeXJBZE01YWpiZTNldldmMXptRHNpVXNsdzJCSVN5Qlh0SnJ5WEd2bmZ5cXBOY3FvTEFERWZ1UFhMQ2E2MU15X0FQOVlRQXBLOEs2bTl3blpOeGtTU0I1VUNFTGNLRFJBZFpwWEE?oc=5",
-        "date": "11/26 22:48"
-      },
-      {
-        "type": "positive",
-        "title": "Billionaire Stanley Druckenmiller Sells Alphabet Stock and Buys an AI Storage Stock That Could Soar 112% (Hint: Not Micron)",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYlhGdjBpVEpPMkQ3ZDVtaHNjaV96cktrY0g5QmE2X29UMkxUMUZxc1VzN3lrMmNWVzdTR0hCekhfVVh2RjhualRUZGs5eHFQMUFoYnJpREFidm9rMERQdlFDVVNaRlNkcldubWlhbTFFQWVsTEQ3SmNPSWI4d0lvU204RVBYRVBfSkhkbXhibFBDWm10V3lVYjhyellJclh3MWhYRklNc2Vldw?oc=5",
-        "date": "11/29 18:12"
+        "title": "GOOG Stock $272.44: November Ends Monday Near 52-Week Low",
+        "publisher": "FinanceFeeds",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2JuNWNhRHBZZDN6cWRWUGpRR0VONDQ5SmQ0TEdJNW5Pbkxmd3hLbGxzMndXRHpUQ1dJU1dqX3l5Mk1ScG8wa1Nwb0hZVjlUZVVTZ0oxWWhRY28tVHItOEYtWjd2b3N3eXNPM1hhSTExc1hTMWptQnRQTDc3S0F1cFN4TGxadTRWTi1pWXFQNUtjSHB4RTFNTjEzM1AzcVEzNFItQkxRVzQzWXZFaTJxRkxfLXlFcXc?oc=5",
+        "date": "11/29 15:52"
       },
       {
         "type": "neutral",
-        "title": "Alphabet (GOOGL) Stock Price Forecast 2026: Cloud Hit $20B But FCF Collapsed — Buy or Short?",
-        "publisher": "TradingKey",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeXNna0FPVFVzVTBlNUM5NVVCNU9TLVhBazdFMVhkaFpBelZTMHBGV2ZqWTBwdFhwUVp3ajJLWXVaNTZURlFrRlhVQ010NDZzVTFhblZESDlvME0wWkhhemJBaXlyREZDLXhpckVRM3QxUlA2dW1idHlFQkEtT3FlbEdIb05UT1QtOFcySkRlc0pwRzc2Z25JQXE2YU8zS2JvLUh1ZUxEd3c5a2lETlItcXo3UEN6ZnA0c185SjNlN1J1QzI2VkE?oc=5",
-        "date": "11/29 01:25"
+        "title": "How much GOOGL stock does Alphabet CEO Sundar Pichai own?",
+        "publisher": "TheStreet",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPWVl5RldCQTRvVTFlZDNQTHAwN3ZkQWxFaG1Ld2pRNnBmbmtvUTQyRlJpaUdrdUVwLUpVZFo0QWlFM1k0b3BES3Njb25IRFM5cGcxdXl1UVJVNUlOOF9JV0FxeDd2Zzk0bTUyZzYzMHVIV3g2a0VzNWh1MlIwZ1ZmU0QtV040cnkySWxmT1ktalNfb2JQTjZz?oc=5",
+        "date": "11/27 22:57"
+      },
+      {
+        "type": "negative",
+        "title": "Tech Stock Sell-Off: Down 32%, Is Alphabet a Buy Now?",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaHpYMmNhbDMzcjNZQ0w3MEdFelpzdEtMV1JPT0E0Mm44UGI4ZjVjbnJUQ2xsLTl0MHU1ZzBkLTVBU2lRU1dTRl9PbVJqTUc2ZENkSEw0OEN1MWdPUGNYMjE5SjlvbWxPVTd2TS10d1RJUy1qT0hNOU1yZ284S1NIV1NJV3AzNk1mT0pEZXRkZVZOSTBjNXlB?oc=5",
+        "date": "11/28 02:31"
       }
     ],
     "QCOM": [
@@ -997,18 +997,11 @@
         "date": "11/28 01:33"
       },
       {
-        "type": "neutral",
-        "title": "Qualcomm Is Betting Its Stock Can Nearly Triple. Its CEO Gets Paid If It Does",
+        "type": "positive",
+        "title": "Why Is Qualcomm Stock Rallying Today?",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQLUJidXI2LUF5andQN3pITWFlRjlmdE54amItTENDdVJrR3RxcVFZNUtlal9lYmpKNVRTR25UVDBiNnpNb3BrMkw1cUE0ckpIUnVNMXB4ZGRnYmNYS1hTcTc3TVZhdjZGeEppYmJwRy1xVUZSdGlUaHNTaVA1c0JxaDBRcGEtUUtOVW9vcXBvWkE0ZGlkVzJzeGFxSHcwdl9ZblNJ?oc=5",
-        "date": "11/29 01:27"
-      },
-      {
-        "type": "neutral",
-        "title": "Does Qualcomm Stock Have A Future?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWklaZ0Rkb01WRHduejBmZmRUZFV6Y3c1OU5tbVhOMmZqeTF0RktXejByLWJ0UkE2R0lqRnRiaXl6WU1oSFVjVmpzZGJJTGc4UXo1Q3BVLUJCN1BGblFiTUU3MHlORjhtc2ZrZ3JsUHExTzFYYUtUMzAyN0xrdlhpMjY4dFFZcE1uYmVzSnpvVm5rSHYya054S2RR?oc=5",
-        "date": "11/27 20:24"
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcThJRm5mbnBMWi0xZ3pqa3hDa0hBU2FiS0JlczhyRWRuRDE5bkVnbkhHX0FIVkZmQnVGWjJRY1lNOVhXRFRmczdrdXVnN1F6UGJNLVc2Q19jVUxReGNsOXdVQW5RelZfbzNHWjVmZl9fVkdHRDY3dDdSMzlCTHhvRlNjVE9Cc2FnNGZ6V2dEb2pxdy1zVmlYVFgwckNoTEU?oc=5",
+        "date": "11/27 20:50"
       },
       {
         "type": "negative",
@@ -1016,6 +1009,13 @@
         "publisher": "Benzinga",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeURIdlE2ejk5S3BsdEQ4LWNJMFJfakRQTXFwTEZ3Uk5HRjZtR2JzT19sZFlaMndqR21HSXowZDU1am9DT1FEdGE1ZllwNkVhLUtjcHVnN2c1aFRLVlVqSWxPZlAzNi1LemYyR3BhT2VGS2s3U3Y5NUdaMjQzLTFWMTdWa29NdFEzbEhmdlNzekNKLUhJUVBnNG1fODlsd0o0SnRjLWlXU25waHB1N3Y0T1pfN01WREtXVnA4?oc=5",
         "date": "11/28 02:54"
+      },
+      {
+        "type": "neutral",
+        "title": "Does Qualcomm Stock Have A Future?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWklaZ0Rkb01WRHduejBmZmRUZFV6Y3c1OU5tbVhOMmZqeTF0RktXejByLWJ0UkE2R0lqRnRiaXl6WU1oSFVjVmpzZGJJTGc4UXo1Q3BVLUJCN1BGblFiTUU3MHlORjhtc2ZrZ3JsUHExTzFYYUtUMzAyN0xrdlhpMjY4dFFZcE1uYmVzSnpvVm5rSHYya054S2RR?oc=5",
+        "date": "11/27 20:24"
       }
     ],
     "VRT": [
@@ -1042,10 +1042,10 @@
       },
       {
         "type": "neutral",
-        "title": "VRT 261127 90.00C (VRT261127C90000) Stock Options Chain | Quotes & News",
+        "title": "VRT 261127 149.00P (VRT261127P149000) Stock Options Chain | Quotes & News",
         "publisher": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1Jd0ZZWlJ6SHoxenNvNzFYRVZmamNROVhmeFFiWXM2TmliV09qRllNRWhSRlJUcXptejJFMVlzajZxOHhfcnpLX19aYW5yNWdESzZxZEtPaGROOHRZaGc?oc=5",
-        "date": "11/27 23:30"
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE02bFVJblgzcXQ1YjRZQ1kwMGxEX3Nqb3EzeVdqRFl2YWt4U1UzZ2E3Zlc3LXF6LXRUNTYwUEh4SnVRLWVaWXZiRExRYUNjdXZZdlltRVNzc3A3RGt4WmtF?oc=5",
+        "date": "11/27 15:50"
       }
     ]
   }
