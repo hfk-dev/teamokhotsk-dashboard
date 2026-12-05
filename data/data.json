@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:27:44.014966+00:00",
+  "updatedAt": "2026-12-05T09:30:19.941990+00:00",
   "market": {
     "cards": [
       {
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1316.39,
-        "change": -0.69
+        "value": 1322.7,
+        "change": 0.48
       },
       {
         "name": "KOSPI",
-        "value": 5518.27,
-        "change": 3.17
+        "value": 5241.55,
+        "change": -5.01
       },
       {
         "name": "KOSDAQ",
-        "value": 756.13,
-        "change": 3.27
+        "value": 711.39,
+        "change": -5.92
       }
     ],
     "groups": [
@@ -667,7 +667,8 @@
               1323.98,
               1327.48,
               1325.58,
-              1316.39
+              1316.39,
+              1322.7
             ]
           }
         ]
@@ -735,7 +736,8 @@
           "11/30",
           "12/01",
           "12/02",
-          "12/03"
+          "12/03",
+          "12/04"
         ],
         "series": [
           {
@@ -801,7 +803,8 @@
               5221.17,
               5284.58,
               5348.86,
-              5518.27
+              5518.27,
+              5241.55
             ]
           },
           {
@@ -867,7 +870,8 @@
               736.55,
               731.72,
               732.2,
-              756.13
+              756.13,
+              711.39
             ]
           }
         ]
@@ -875,21 +879,14 @@
     ]
   },
   "rsi": {
-    "AVGO": 44.0,
-    "BE": 57.1,
-    "GOOGL": 46.5,
-    "QCOM": 44.7,
-    "VRT": 48.3
+    "AVGO": 41.7,
+    "BE": 56.6,
+    "GOOGL": 44.9,
+    "QCOM": 43.4,
+    "VRT": 45.8
   },
   "news": {
     "AVGO": [
-      {
-        "type": "negative",
-        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
-        "date": "12/04 15:10"
-      },
       {
         "type": "positive",
         "title": "Broadcom’s (AVGO) AI Growth Looks Underpriced Ahead of Earnings",
@@ -899,17 +896,24 @@
       },
       {
         "type": "neutral",
-        "title": "AVGO Dec 2026 360.000 call (AVGO261207C00360000) Stock Price, News, Quote & History",
-        "publisher": "Yahoo! Finance Canada",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNcXMtb1Y2WkNDejVBNWVXZWxMN0NkeWhqbHhiOUdnLXNIQk9LSWFrWkJfUFplVzJiR2VmdUs4Z3g1TmZrYml3dDhFb09rVk1aMDNtTUhaTnFGeEpobFpoTmpkUi1lUQ?oc=5",
-        "date": "12/05 10:01"
+        "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVh3YXl1MktzSjJFZUJwMEREZXJJSmNKWkJxQ05ZNXV3SEd6WVp0alBHMnhKN3BMWGZoQ3I2WXNvczd0OEVab0wzNHRaTzRDbjFENzdMNHI2SEQ1UHRnZ2dyTTVRMUJiS2lKMXZXQVRXSlcteHpCQVRuNVpnUWJkRENnRy1rSkktZHFMNGQ5eWpGSmJ2YlpqdmdsQ2ptOE9nRzMxT0k0ZXNPbmhwNFBfbVlUZlFLNmhwSmsweHJVU0pBcDJvV05WYlVLMzVKWHM?oc=5",
+        "date": "12/03 23:45"
       },
       {
-        "type": "positive",
-        "title": "Should You Buy Broadcom Stock Before Dec. 9? The Answer Might Surprise You.",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXpvdERmRmU4VWxNRUQ1Tl9sa01HTzdCLWZjZWVQcFdONEJQNlM4cUFjSG9qa0hrWlNsU0VJaU0tNS1jSlo1YWN1YnFsYW93SXVROHBaRW5iV2F3eG5lVDZva2xOX2x2dDNOUHRGTFpoZmlkRGdRNF93NThNNUdIYXhuSldidkZSNFdxUXdXaUxucXgteGpqRW5zU2tJNUVhR2I4?oc=5",
-        "date": "12/01 22:45"
+        "type": "neutral",
+        "title": "Broadcom (AVGO) Stock Gets Fair Value Trim As AI Optimism Meets Valuation Caution",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZzBQMlBFelVpb2JkUW45SUJmanJOTlBuUWxzcWxFUC1yTnltUkZ1Z2FZS2Vld0dCTlZGUVEzakR1UDFKdDVZWGdacFlGNDZQc3o0NTBIOEZramdNZmNoRmlpblkyRmVMeHJuN1lSM3F6ZnlfTzlvbG85cnlBcGVFMDFyM3ZUMVpFdG1SSlR2c2x6OWRRVFZ0Nkx3?oc=5",
+        "date": "12/03 09:16"
+      },
+      {
+        "type": "negative",
+        "title": "Why Broadcom (AVGO) Stock Is Down Today",
+        "publisher": "Quiver Quantitative",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLVFXeGJQX0hIVnRKWGI5OHZBa1lhWUN2eG84STZJdFBKenE2aHpuQmNHQ1F3V0g2OWxtN0FFYzJHT0N5VzlBdmdzbFhiNi00QVJ1WmlLampuSVZiM1lNc3A1SC12bFNqdENZNjB1ZnR4ZUNRLWljMnludnZwYmp6cURB?oc=5",
+        "date": "12/05 00:33"
       }
     ],
     "BE": [
@@ -928,18 +932,18 @@
         "date": "12/01 00:46"
       },
       {
+        "type": "neutral",
+        "title": "Bloom Energy Just Rallied 45% in a Week: Is $300 or $150 Next for BE Stock?",
+        "publisher": "24/7 Wall St.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZ2o0NHBJaFVINHNhNHFod2tta2ZHU1FQMURRUDlSZTlNQ1lkYUJYekpoYkpWUWdrclZoS0MxSUtEOThraGpkTURBVEFJVUdELXpBQ2RBT3NGaUZTWlVTZGZtWTR6WThyaUZEbHhkYmkyN3dUSzBlcnRISm00cXkwcF96VmlZd3o0YUFDaTl6Q0R0ZXlKZjg3YWxlTGNaVW9saDAyanhxb3dVVC01Tk9CeHBFYWk?oc=5",
+        "date": "12/03 00:05"
+      },
+      {
         "type": "positive",
         "title": "Bloom Energy (NYSE: BE) stock surges 7% on SpaceX’s $24 bn AI data center project",
         "publisher": "Beinsure",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa0dZOGJzUU1nS0FqSms0NF9NRVQ2X0hCRXllVDRhN0R3Um42Q3FUOHczS0V4OGdoWDlRSkpxdkxHbGRhRXBxVGtZOVZfNG94d0IyVkltbzl1bVdSSzVKeVRVNnpESWRKSG85QWhfSVY3dzdLazAxR0NjdllrZm9WeV9aRmRwQzlhaXRuRnhNRVdXMzFtNWc?oc=5",
         "date": "12/02 01:17"
-      },
-      {
-        "type": "positive",
-        "title": "BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom ‘Critical To The AI Buildout’",
-        "publisher": "TradingView",
-        "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPNURuUHZKa2ZTMTZlLWJTUXVVU2pvUV9oYUFvd3gwcm9mMmJvdnJ3WDNoNVdPSk85S0I0bldVdkIxSzFGVDFfLV9JdEdEV1k0MzJjRGNuVFV1YThUQVMtVzlEczhtb1RQTWh0N1QzZHR3aXMyRjVOazMwZ3FUR2NJeHFEMzduekRUV3EtN3BXY3pYV3RBcVdWQkxtSl91eHlRRzZoeGktVmVXeVZDalBYNUdyd3BUVGE5LTlaZzBoRGFRQkVKdF9LSEpSc01aM2hzNEM4ZWhaVURRR2xtRVdfTVlXSXhXbExOelk4bEctNS1Id3diVVVF?oc=5",
-        "date": "12/02 10:14"
       }
     ],
     "GOOGL": [
@@ -965,11 +969,11 @@
         "date": "12/03 17:40"
       },
       {
-        "type": "neutral",
-        "title": "GOOG Stock $286: Alphabet Holds as OpenAI Report Hits Chips",
-        "publisher": "FinanceFeeds",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSUY3SzZ5UHUyXzZNNGhwdGc3SkdkRllYaWFZQ05UQ1p1Qy1oN2hpaGUxMlJiSkhUTGVITktYRkdjcW1QaWx2OWhSakpkVDBtMXlQalFlVzZ6aWRNbG95ZWFKZTktb0FIUjdsc1AyTVNnclpfVGRjVkQ4NDREOV9yVGpqd3BoREUxbnB5TEptcEFaU0dqREh6T1JpX1phTVRHOF9wSmtuWmVqWU4zOXNqWQ?oc=5",
-        "date": "12/04 22:38"
+        "type": "positive",
+        "title": "Alphabet Stock (GOOGL) Forecast – Analysts Remain Bullish Despite Ongoing Concerns",
+        "publisher": "TipRanks",
+        "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZnhqU0p0aFJNXzN1Q1REWVZ6WVZyRmxvOEk0b1BpLVhZY1FFSUE3MzRxbVBGTTZyMEE3NEYwOUc0U3hydmRpNEN1Y19YM2luSDY0V1JURlBGVDY0QjRYdjdfNm1CdVpDQXZhd0Q5VHRTWFFDXzU4a0xucEN3YU14WEFGQ2FMSTlReE9Nd1ZmZGVPdEpwR2ZlSzY2eEhwYXFYWW9OWmR4RmU4Zkg3?oc=5",
+        "date": "12/03 11:47"
       }
     ],
     "QCOM": [
@@ -1018,18 +1022,18 @@
         "date": "12/04 22:55"
       },
       {
+        "type": "negative",
+        "title": "What Is Behind The Fall In Vertiv Stock?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQbk5vZkkyWmR1YWtlSE9NLWJnNmtoeVFzOTdueUd3S3VLSVJrNnpXSHNVRzBUc2t1enFyUWs4UW9maVljZ0I4MjFwaWdGbWlPdEVDZ244Mm9vdnJ1TEdFZF9KWjVuVzk4V0I5eXNPYm83Nk1OV1R5aVpSbWtCR01Bb1JaaGdfUGZuRFdHLTFZbzEwYkJRaHR6cnFZX1RqTDZV?oc=5",
+        "date": "11/23 17:00"
+      },
+      {
         "type": "neutral",
         "title": "Vertiv Holdings, LLC (VRT) Stock Forecasts",
         "publisher": "Yahoo! Finance Canada",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVXBibE1JWF85WF9DTFdJelEzQkpVaEtNeXdfSEtMaFI4allHWkdYaHpCb3NYOTNSOGZSSjZkdDUzRlgtZmZabWpxeUotVHIzTkp2OUx1TXdSRzQ0WXhaNVoxQjZQd21ONS1IbnM4R0RNX0dzV2laZEJHYTdzbk9xY09OQVlSNUJpNXQ4aXhmNVdrWFk?oc=5",
         "date": "12/04 21:22"
-      },
-      {
-        "type": "negative",
-        "title": "Vertiv Holdings loses 8% amid broad weakness in technology shares (VRT:NYSE)",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmVfX1h0T1dkd0V1UTNhSENEaGVwUC1GZFY2YllnS2RjblptdVU4eFloZUtxamZrQWRxT1FCamYtOV84TTBWM0VwelcycW92cFppX1hKQ2xrdEN4M2I4ZEUxRXpxSnUwWEVtdGNseFJkLURrVjNzUnBVWkJqc2ExaU1fWjZSN3pVcFRjREhpVGNUdU5FQXZQRi1LRFBnUk1jdmV6X1EtVDJHNnowOTlJ?oc=5",
-        "date": "12/05 00:46"
       }
     ]
   }
