@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T23:29:07.038071+00:00",
+  "updatedAt": "2026-12-07T04:26:03.980289+00:00",
   "market": {
     "cards": [
       {
@@ -29,18 +29,18 @@
       },
       {
         "name": "원달러환율",
-        "value": 1318.98,
-        "change": 0.2
+        "value": 1314.38,
+        "change": -0.15
       },
       {
         "name": "KOSPI",
-        "value": 5241.55,
-        "change": -5.01
+        "value": 5266.39,
+        "change": 0.47
       },
       {
         "name": "KOSDAQ",
-        "value": 711.39,
-        "change": -5.92
+        "value": 710.18,
+        "change": -0.17
       }
     ],
     "groups": [
@@ -668,7 +668,7 @@
               1327.48,
               1325.58,
               1316.39,
-              1318.98
+              1314.38
             ]
           }
         ]
@@ -676,7 +676,6 @@
       {
         "name": "한국 시장",
         "labels": [
-          "09/04",
           "09/07",
           "09/08",
           "09/09",
@@ -737,13 +736,13 @@
           "12/01",
           "12/02",
           "12/03",
-          "12/04"
+          "12/04",
+          "12/07"
         ],
         "series": [
           {
             "name": "KOSPI",
             "data": [
-              6687.21,
               6995.39,
               6954.52,
               7051.64,
@@ -804,13 +803,13 @@
               5284.58,
               5348.86,
               5518.27,
-              5241.55
+              5241.55,
+              5266.39
             ]
           },
           {
             "name": "KOSDAQ",
             "data": [
-              813.5,
               822.19,
               811.88,
               830.37,
@@ -871,7 +870,8 @@
               731.72,
               732.2,
               756.13,
-              711.39
+              711.39,
+              710.18
             ]
           }
         ]
@@ -895,18 +895,11 @@
         "date": "12/06 23:21"
       },
       {
-        "type": "neutral",
-        "title": "Here's Why Broadcom Inc. (AVGO) Fell More Than Broader Market",
+        "type": "negative",
+        "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRlY4WHdqWmVWU1JDeUhrWWJ6b0o4YWg3dW9GVmk0OHNzckJQVU1yOUlNVUZ0OG5UQ2I4RVczSGg5RmpXd3RSQ2wwQlBubHhJZnBTb3FDcmE4Tjl3X3JzN3FNeEJRVjF5cFFPbDlmc1hxdWxkUWNKbVNRYmNEM2swTG9acm9rdmxEbVpXbVUyaHFIOGU0Y1Rz?oc=5",
-        "date": "12/05 06:45"
-      },
-      {
-        "type": "neutral",
-        "title": "A Once-in-a-Decade Opportunity: Broadcom Is One of the Smartest Stocks You Can Buy Right Now",
-        "publisher": "The Motley Fool",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWVh3YXl1MktzSjJFZUJwMEREZXJJSmNKWkJxQ05ZNXV3SEd6WVp0alBHMnhKN3BMWGZoQ3I2WXNvczd0OEVab0wzNHRaTzRDbjFENzdMNHI2SEQ1UHRnZ2dyTTVRMUJiS2lKMXZXQVRXSlcteHpCQVRuNVpnUWJkRENnRy1rSkktZHFMNGQ5eWpGSmJ2YlpqdmdsQ2ptOE9nRzMxT0k0ZXNPbmhwNFBfbVlUZlFLNmhwSmsweHJVU0pBcDJvV05WYlVLMzVKWHM?oc=5",
-        "date": "12/03 23:45"
+        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSmoyVERGYXpyOE5Wb1dkNEVQcXFjVkVWd1VuVmFKQWxSNlhGY0Q5Wk1CTUpzQWVQUTVPM3VZUWx3ZlV3dmlnOEphd0pUTUJFcnpIWVE4Ymhxc2hOY3c2MllMaUVXeUhVLWM0V3pITnpJZUZPTzhrYUhZcldqWmxaeXJWQTQ5TWlVY0wzeE9jcElGcmpGUUE2Nl8wRXc?oc=5",
+        "date": "12/07 08:13"
       },
       {
         "type": "neutral",
@@ -914,6 +907,13 @@
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVnlSRWsxT29JZlNsMXEySU5Jb3hGWHJuclVCSVR1QkNHZWlIUWpPVWhMUElOR1hneXVXMFFreUcxUkZuVDFHSnR2VXN4dWhES1JHRWVaWlVRVXpVM2Vla2MzTWpSMnhFUi1qZ0hINTZGcUhuRmhPMTJRTV9qd3lHLXVYX1prX2xfbXpocEc5ZHZxV0NZMmgw?oc=5",
         "date": "12/07 00:52"
+      },
+      {
+        "type": "negative",
+        "title": "NVDA, CRWV, ORCL, AMD, AVGO Stocks Plunge After Report Says OpenAI Trails Internal Sales Target",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTzlvNG1YZ21mTkJGdHdtUnBHRTVkZzJpRndQemdaVVUxQmF4cjNkcWN5Vnp1Y3N2MGNEcDRWSUREOS1qR1Rjb0VmLTJ1UHc5b3FqOERnb2tQYUJMLXk4Z1VoTmFJdFNybkNOUjdpdDE4SHFKeGtGYl8yZm4xcGdmSUxpM1prUmdWQ3F2UUVfVk9wdw?oc=5",
+        "date": "12/04 15:10"
       }
     ],
     "BE": [
@@ -923,6 +923,13 @@
         "publisher": "Yahoo Finance",
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORUR1MlptajQzVnRPNFBYQUNjUklGV2FtVWZYMzFhRFBTSmdWZi1ZWVEzMkg3UE4wcXhCd0xTck5TWW9kVnhLMjJPbWh6T0w4aUwza05CcDNJYl9oMGV0dGVOSnNLemdKWG5RS0FXeTgwZmFEcVBCVHh5VHdHR3VwMXVPQ2hkbm03djJNLXNWdDhqeVdObWpZVFhHbw?oc=5",
         "date": "12/03 10:14"
+      },
+      {
+        "type": "neutral",
+        "title": "Bloom Energy(BE) Stock Price Today | Quotes & News",
+        "publisher": "Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQ2lYRWtBYV9JN3E2QlpENWRYQTAwdnhWZUpqNDJka1VjdER4YWlOWUpoaU5PUTFWeVdSR0MxYWVuUloxR2V6YmdMdGtid1BkV2JJYnRtbjFXekxkN0VmQTRYdDl3YlF2bEV2RTJXQ203TXBXeUxrTVdDLW5UQ1lXX0JaaFJhNzhsVlBKUUROaTRkMVZHX2FMM3BQVkVWempOdkJFWklVTGNSeEhXU3hyU244TWh6Y1k2N3ZpeUpCQUtuellVY2w4R3BCcFh1bkE1UnJaZi1kaVZJQlZOazBDSW9vQldSOTN0RzE1bGVIbVlYWXhtb1FFbnZfNXpXMXNmYXItOHNEM1lfWmRJUmhEUWdrWDFfYVhWeFFnSDZCb1FuRjhhTGZtRTVQZ3VvbjNJaHdyZlIzUVVDSlgyRlZrVjZ3V3BadHVLYTZsQXdiYzQ2c0Q3N3UzaTA1cFNYQUFaT1RSSmMzbzV1Wk0?oc=5",
+        "date": "12/05 06:00"
       },
       {
         "type": "positive",
@@ -937,13 +944,6 @@
         "publisher": "Beinsure",
         "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSnFLZVNtY0hIcUNuVnlzXzdGb0NWLVBqQU9VdjFNNmU0c0sxSThfOWJsOFlxaERFcU0wWmRkUklGcloxRXhhXzFFOXlZMmNicmpXYVg0Wk1kOE1PeXFiZGprVlNtMDZkckUxY1ZrZ1JkcmxyN1V6dzZHYkZjNGtWdnlRQmFLR3ZYZFZzNTF2ZVhzdlRhNnR1TTVVNjQ?oc=5",
         "date": "12/06 19:36"
-      },
-      {
-        "type": "neutral",
-        "title": "Bloom Energy(BE) Stock Price Today | Quotes & News",
-        "publisher": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQ2lYRWtBYV9JN3E2QlpENWRYQTAwdnhWZUpqNDJka1VjdER4YWlOWUpoaU5PUTFWeVdSR0MxYWVuUloxR2V6YmdMdGtid1BkV2JJYnRtbjFXekxkN0VmQTRYdDl3YlF2bEV2RTJXQ203TXBXeUxrTVdDLW5UQ1lXX0JaaFJhNzhsVlBKUUROaTRkMVZHX2FMM3BQVkVWempOdkJFWklVTGNSeEhXU3hyU244TWh6Y1k2N3ZpeUpCQUtuellVY2w4R3BCcFh1bkE1UnJaZi1kaVZJQlZOazBDSW9vQldSOTN0RzE1bGVIbVlYWXhtb1FFbnZfNXpXMXNmYXItOHNEM1lfWmRJUmhEUWdrWDFfYVhWeFFnSDZCb1FuRjhhTGZtRTVQZ3VvbjNJaHdyZlIzUVVDSlgyRlZrVjZ3V3BadHVLYTZsQXdiYzQ2c0Q3N3UzaTA1cFNYQUFaT1RSSmMzbzV1Wk0?oc=5",
-        "date": "12/05 06:00"
       }
     ],
     "GOOGL": [
@@ -985,11 +985,11 @@
         "date": "12/03 18:14"
       },
       {
-        "type": "neutral",
-        "title": "Qualcomm Is Adding AI Data Center Revenue From The Hyperscalers, Shares Are Still Undervalued",
+        "type": "negative",
+        "title": "Qualcomm: Extreme AI Chip Uncertainty And Margin Pressure Concerns (NASDAQ:QCOM)",
         "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0lXM2ZWRkdrbjRQNlM1WlM2QnpBNVk3N2JrLXJjZnZYZzVmM2FvLWVEOTFxci02SC1YbE05cHV0STFxWkV1YTNBQUFVcGNXMXd5dW56ZXhjSzJ5TEtEZFhBbW9wWkJCNlR5MmFsRHJld1RiWVFGbFRDeTFvUXhXXzhUd0p4aWZGZ0g0bUs2RXdSb1FXblFaSXBaVzFMM2dRbFk4V0NqRkZGSk1LOHF6M0FoNHROTlFUdkUwNndEYTBaYTQ0YlJXMHR6emxCQQ?oc=5",
-        "date": "12/06 22:45"
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeXByNDB4SmVfN2ZmSnV6MU9ZX3RpNlhhaldITk5xOXo5SnpJSUJFTXBFWlQyblhiTU9MbjVrYi1NekE2Q05YYVVfOHAzaGhmeHRhYklqSk9yQVQybFlhS3diYmd3LUc0eWRSRkk1UVdvTTlyY0hONlE2M2xlSWNXWHNIXzdCLWpKVVRqbFdmWWUzdmkyZzFuYjZCenRFWjd1VE43VUFudklWYnEwTzY0NnB0TDJUUFpXalcxdA?oc=5",
+        "date": "12/07 13:02"
       },
       {
         "type": "positive",
@@ -1029,11 +1029,11 @@
         "date": "12/04 22:55"
       },
       {
-        "type": "negative",
-        "title": "Vertiv Holdings loses 8% amid broad weakness in technology shares (VRT:NYSE)",
-        "publisher": "Seeking Alpha",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmVfX1h0T1dkd0V1UTNhSENEaGVwUC1GZFY2YllnS2RjblptdVU4eFloZUtxamZrQWRxT1FCamYtOV84TTBWM0VwelcycW92cFppX1hKQ2xrdEN4M2I4ZEUxRXpxSnUwWEVtdGNseFJkLURrVjNzUnBVWkJqc2ExaU1fWjZSN3pVcFRjREhpVGNUdU5FQXZQRi1LRFBnUk1jdmV6X1EtVDJHNnowOTlJ?oc=5",
-        "date": "12/05 00:46"
+        "type": "neutral",
+        "title": "VRT Dec 2026 180.000 put (VRT261231P00180000) Stock Historical Prices & Data - Yahoo Finance",
+        "publisher": "Yahoo! Finance Canada",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rMlNpeG9pQnd2N3pNWjlsUS0zaWhTNGZ1dEpBUVNJRHMwTWJJX3FoaThwbzRLSlVJZWdFb1dQcThxVnhtcEhOQnhJeV9ueFVlMDQ5bTcxSEc4RlhiWDJZakMweHF5alZCNTJXVEtJdw?oc=5",
+        "date": "12/07 04:30"
       }
     ]
   }
