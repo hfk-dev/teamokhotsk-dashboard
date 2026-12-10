@@ -1,53 +1,52 @@
 {
-  "updatedAt": "2026-12-09T14:18:04.361775+00:00",
+  "updatedAt": "2026-12-10T05:08:16.091580+00:00",
   "market": {
     "cards": [
       {
         "name": "S&P500",
-        "value": 7257.08,
-        "change": 0.48
+        "value": 7258.07,
+        "change": 0.01
       },
       {
         "name": "NASDAQ",
-        "value": 24026.11,
-        "change": 0.84
+        "value": 24063.38,
+        "change": 0.16
       },
       {
         "name": "다우존스",
-        "value": 50738.8,
-        "change": 0.63
+        "value": 50735.17,
+        "change": -0.01
       },
       {
         "name": "공포지수 VIX",
-        "value": 21.88,
-        "change": 0.23
+        "value": 20.73,
+        "change": -5.04
       },
       {
         "name": "미국10년금리",
-        "value": 4.98,
-        "change": -0.4
+        "value": 4.94,
+        "change": -1.2
       },
       {
         "name": "원달러환율",
-        "value": 1319.66,
-        "change": 0.61
+        "value": 1320.28,
+        "change": 0.23
       },
       {
         "name": "KOSPI",
-        "value": 5260.88,
-        "change": -1.27
+        "value": 5389.05,
+        "change": 2.44
       },
       {
         "name": "KOSDAQ",
-        "value": 724.63,
-        "change": -0.67
+        "value": 734.25,
+        "change": 1.33
       }
     ],
     "groups": [
       {
         "name": "미국 시장",
         "labels": [
-          "09/09",
           "09/10",
           "09/11",
           "09/14",
@@ -110,13 +109,13 @@
           "12/03",
           "12/04",
           "12/07",
-          "12/08"
+          "12/08",
+          "12/09"
         ],
         "series": [
           {
             "name": "S&P500",
             "data": [
-              7636.36,
               7591.7,
               7656.98,
               7619.98,
@@ -179,13 +178,13 @@
               7405.98,
               7297.07,
               7222.54,
-              7257.08
+              7257.08,
+              7258.07
             ]
           },
           {
             "name": "NASDAQ",
             "data": [
-              26253.34,
               26081.72,
               26333.04,
               26186.41,
@@ -248,13 +247,13 @@
               24773.02,
               24186.78,
               23826.04,
-              24026.11
+              24026.11,
+              24063.38
             ]
           },
           {
             "name": "다우존스",
             "data": [
-              52380.66,
               52064.1,
               52573.29,
               52421.2,
@@ -317,7 +316,8 @@
               51156.87,
               50760.79,
               50420.61,
-              50738.8
+              50738.8,
+              50735.17
             ]
           }
         ]
@@ -461,7 +461,7 @@
               21.67,
               23.26,
               21.83,
-              21.88
+              20.73
             ]
           }
         ]
@@ -603,13 +603,12 @@
               5.02,
               5.0,
               5.0,
-              4.98
+              4.94
             ]
           },
           {
             "name": "원달러환율",
             "data": [
-              1339.21,
               1339.17,
               1348.17,
               1344.64,
@@ -674,7 +673,8 @@
               1316.39,
               1315.91,
               1311.71,
-              1319.66
+              1317.26,
+              1320.28
             ]
           }
         ]
@@ -682,7 +682,6 @@
       {
         "name": "한국 시장",
         "labels": [
-          "09/09",
           "09/10",
           "09/11",
           "09/14",
@@ -743,13 +742,13 @@
           "12/04",
           "12/07",
           "12/08",
-          "12/09"
+          "12/09",
+          "12/10"
         ],
         "series": [
           {
             "name": "KOSPI",
             "data": [
-              7051.64,
               7033.92,
               6909.91,
               6684.37,
@@ -810,13 +809,13 @@
               5241.55,
               5223.94,
               5328.41,
-              5260.88
+              5260.88,
+              5389.05
             ]
           },
           {
             "name": "KOSDAQ",
             "data": [
-              830.37,
               836.92,
               820.64,
               806.79,
@@ -877,7 +876,8 @@
               711.39,
               707.27,
               729.53,
-              724.63
+              724.63,
+              734.25
             ]
           }
         ]
@@ -885,34 +885,20 @@
     ]
   },
   "rsi": {
-    "AVGO": 41.1,
-    "BE": 54.1,
-    "GOOGL": 52.4,
-    "QCOM": 43.8,
-    "VRT": 45.7
+    "AVGO": 38.1,
+    "BE": 55.9,
+    "GOOGL": 50.1,
+    "QCOM": 50.7,
+    "VRT": 46.5
   },
   "news": {
     "AVGO": [
       {
-        "type": "neutral",
-        "title": "Can Adobe or Broadcom Stock Rebound as Q4 Earnings Approach?",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZ3RDWFZKb1FHM05wSlNGTkFHLVRhY21WWnd5bVQyZ2hqemRJdmd6T0tTVERrcWlGdW01YlFYVHJ0UVZXVzVrV1lseTNld25zU0lhUHgtQ0kwR2lNREhid1l5ZnE5VURlVmVSOTVZU2ZlN1VrVW4xSGF2TlpYRU1OeHNRbi1PbHljaWI5emp6UkhtUDJxR3dGX0tWLTA?oc=5",
-        "date": "12/09 06:30"
-      },
-      {
-        "type": "neutral",
-        "title": "What to Watch for in Broadcom Earnings as AI Jitters Pressure Shares",
-        "publisher": "Morningstar",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYl9SVTJaclBySUo2bnhIRlNoX1hlYkFPV2ZMTDZpY014RmVqVXVnNDlyR2xlNklULXBzdmp1QXNWWmFXZTJxR0lmNUFwc05ic2d1OGdnZVUweUoyaGo1VEEwTlFoRWp6Z2JxRzB4NnhvanVLTEFyNXc2XzdESTBqSzNJZ2V0MkptaXdLX2s4VlZTeUZMeFN1alprdFFtbkZ0?oc=5",
-        "date": "12/07 19:30"
-      },
-      {
-        "type": "neutral",
-        "title": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQkhiYzNVYlhYM1hMdlNHc0l0RmNUbzBiSWFFSWgwWC00VzdRU0ZTa1ppLVBjazNDYnU3a0pYMjdHVUxCYnA2TGJQUy14N1pEaTVYUmk4cDlPRlRGX0M0em9wZUpFdXFiYldjMjBtU2trT09STjdidWxNMm5Ib2ZqWjVPRzBlVjZsZl9GdklRQklGUnlxbHpV?oc=5",
-        "date": "12/08 23:21"
+        "type": "positive",
+        "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+        "publisher": "CNBC",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3UnN2VTZLeXRBVkY1MG5lRkRxUndVcEhsNjF0cU4xU25zaXBvTnVzQ0VCcFNieGQ5NmtGM1NscXR6OWNxQ3g1N05EUXlhYjJVZjFpY2I0UDFzWmdRV1FDQTBfeTdGOS0xcUhxRUxjWlVVaUtyR1lWTHVSQ1hPeE3SAYQBQVVfeXFMTTVncmRXZ3lFNDdBQndEb1llNEJMaXVwMmpaem9TU2VlZjlnc2ZaNVRQQ1pvaU1SZEdhbnN5NzRjRGoyWFdCcHpRcEdqZnpzYzU5dS0yZE1mLUZHZjJkN2luOU5qUDltR08yMVVyU3BWc25JX2Q3SFpuWXlSS25DYWlfdmNx?oc=5",
+        "date": "12/10 02:10"
       },
       {
         "type": "positive",
@@ -920,52 +906,66 @@
         "publisher": "FinanceFeeds",
         "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPS0t6R3JSNDYzWTZpZ0VuX0ozZlBtRUJtQk1vc0hQSnllZ0diNEJpMGRMZmN0NWdHRzhhc252TlV1V3RfdUdTMTJLMGlGd1NXVTJrbGxRS2M4MmFrT1ZqWkxnVFJZdTQxWjk2Sm1YVi16TTVBamRJd2VvU0pFSnVfNS1YeWIyWnFMblZPYg?oc=5",
         "date": "12/09 22:05"
+      },
+      {
+        "type": "positive",
+        "title": "Broadcom (AVGO) stock rises as Q4 earnings beat Wall Street estimates",
+        "publisher": "Beinsure",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5qclJ1YzhIRjVKekNPbFZ1dm41NXZGSWFMRzFZN1FLaXYxWkJYV3p2cHBVSVR1YkM0RWl5VVBOMFc3dFNzYVA3Q283eG5YUi1kc0hiQVB0M3pCM1daMm5LY19pdFYySEQ0RUxjRGl0am9XZFdrZGc?oc=5",
+        "date": "12/10 07:31"
+      },
+      {
+        "type": "negative",
+        "title": "Broadcom Stock Drops Premarket Ahead of Q4 Report - Broadcom (NASDAQ:AVGO)",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdHhOX19yV2pHLUZ0eTVucnFqUmthb0tCa2s3ejRuajJ0QUx5WGpESUFkVVVJdm4zQkJOa0NCaEx2ZUQ1djVrcGZlamVOT1c5Ui1PN0tKNVdhZjZiX0dvakRka25jM25sYXRmVjZEOVVON25SQ3RiRm9URkxSc1lnSk96TkJONWNUS09ieG1CSFgyNU1yc1UxdEpuOTJhdzJ3TlFldW0tem4?oc=5",
+        "date": "12/09 18:37"
       }
     ],
     "BE": [
       {
-        "type": "neutral",
-        "title": "Bloom Energy Corporation (BE) Stock Forecasts",
+        "type": "negative",
+        "title": "Bloom Energy (BE) Stock Could Be Reasonable Given Its Cash Flow Outlook",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSUFiam00R3hjbWNHR25JNm9ieUtFc3NNOUFwM0hCMU5EVDVIb1Z1cFFIQzNhQmNQZXVaa1hJekpENk5aS3lMd3NUTTlUUWdwWFdtMlZyTlc0VXpFX3pkenlMLXN5ekNaOGpfZXZDOVNkdHNZNmdvZDFDZXF1clpCTF9UUmNWd01HQmpGdA?oc=5",
-        "date": "12/09 13:58"
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMU1FSlpQdHlXc3dqNjdNV0VjbEFPYWtaLWNaeGZFY24yY1FyRGlDNGc3bzlCUnZzWFBfclBZU0JjRnI2eWt1YlJ6eUgzNmhITHFlejhoTjRvSl9McE12bElNZlUwaVg1Q0kxX1NLRTVmUXB2VFI2Xy1ud0JmRzFRcFQwOG1ORFBUaWhJWkkwWndkWmZKWWpLOENETTEzOUtGd3c?oc=5",
+        "date": "12/10 02:14"
       },
       {
         "type": "neutral",
-        "title": "Bloom Energy vs. GE Vernova: Which AI Power Stock Has the Better Path From Here?",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOd1EyV09mM1RaaDlLeEJXQ1lKY0ZrS3UzZHRfN0Q3SXdwOW9sb2d3bGxpQ2VUXzkzUFc3S2dVblY5UkloYjB5TDdXNm5CbUJIYXZsUlVIeVMxMGVLQVdFYkxJQUlnYURHSnE5MWJQemVscVJobUIyX1RNTFJET0tIYkhxMnJMWmF0aTUzSFlVQ0Z0bUY3S0NmTFktcnA0c0V5Q2JMOHNWclo1dFJwWldVZzd6VVUxRExzR0EyVl9sX2ZOZXZhRXBxMlVOTkZJOWRMaE9HVDJTRnM4Q09yaE5Xc3J5bkZGUDU5NnViaHp4R2tTY0Rk?oc=5",
-        "date": "12/09 22:28"
+        "title": "Why Is Bloom Energy Stock Surging on Wednesday?",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNDEwRnJrTUJMa3ZiX1dUSFBvWTVpZlZTdVhYdUd1NEtISHJuNFlaeDR3Z2lKaFRQemdEZW9lc0VqdVFQOFptSFZKWnAxVWhyMFkzbnkxOW1pQVZ0NUF5bmdISFdBaWxBNzVLZHg3TjBNUl8yZWpfeUwwcGFFUVViYUFtRmJkRGNQMG10YnprM2tXM0NNWkh2YmZnV1BZZ1B4ek15VFU2SExnYlE?oc=5",
+        "date": "12/10 01:01"
       },
       {
         "type": "neutral",
-        "title": "Bloom Energy(BE) Stock Price Today | Quotes & News",
-        "publisher": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQ2lYRWtBYV9JN3E2QlpENWRYQTAwdnhWZUpqNDJka1VjdER4YWlOWUpoaU5PUTFWeVdSR0MxYWVuUloxR2V6YmdMdGtid1BkV2JJYnRtbjFXekxkN0VmQTRYdDl3YlF2bEV2RTJXQ203TXBXeUxrTVdDLW5UQ1lXX0JaaFJhNzhsVlBKUUROaTRkMVZHX2FMM3BQVkVWempOdkJFWklVTGNSeEhXU3hyU244TWh6Y1k2N3ZpeUpCQUtuellVY2w4R3BCcFh1bkE1UnJaZi1kaVZJQlZOazBDSW9vQldSOTN0RzE1bGVIbVlYWXhtb1FFbnZfNXpXMXNmYXItOHNEM1lfWmRJUmhEUWdrWDFfYVhWeFFnSDZCb1FuRjhhTGZtRTVQZ3VvbjNJaHdyZlIzUVVDSlgyRlZrVjZ3V3BadHVLYTZsQXdiYzQ2c0Q3N3UzaTA1cFNYQUFaT1RSSmMzbzV1Wk0?oc=5",
-        "date": "12/05 06:00"
+        "title": "What Can Make Bloom Energy Stock A Buy?",
+        "publisher": "Trefis",
+        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZFBUMnVadFExblBwSTFHU0pGUmVkcGFuckZIa2VkUTZzMXE3dVFnMzFsSk9xWU91MWVGUHVPZC1fUW5NNjdVNEZDdEhIVEozSEN4UmtLcE9TUHhwR1VFc0VlelFNdy1NWHRGLXRlVlBFYy1ReHh5Wlp6Sm9HT2xFQmwwU3J0TXJsNHBONDhCWmRsbkhvT0dMY3pvVTJnQQ?oc=5",
+        "date": "12/09 21:39"
       },
       {
         "type": "positive",
-        "title": "Bloom Energy Stock Is Down 53% From Record High. Wall Street Is Ready to Pounce.",
-        "publisher": "Barron's",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE00Zzh6SlhXWnVESHZNZkVXUHB3NEFwV1NvUEhkbFI1VDM1dU9xTzN5SHJtTDd1M0g2d3c3ejB0Z0NaQ1RxRTBfdGhIRGdjdWE5VzhKVU9FMktBSHlkRDBvclVRVnd3dEpYS1EwRnE4OGNaQQ?oc=5",
-        "date": "11/30 17:00"
+        "title": "Here's Why Bloom Energy (BE) is a Strong Momentum Stock",
+        "publisher": "Nasdaq",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWE84c19UdGRNc18xRS1DSFJDVm1Vb1J0WWlva09xMnl6ZDF6dEhWT1VsT05lZTdRUkxCSTZRaE13VGRweFhoVndsdTJrRlBMS3k5X0hrNUFma3JkcndSODNnNXhTWVExTDJyU25CdnA4T3hwZ05peVFPUnZuUUNJelh3b1Z6Zw?oc=5",
+        "date": "12/09 22:50"
       }
     ],
     "GOOGL": [
       {
-        "type": "positive",
-        "title": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
+        "type": "neutral",
+        "title": "Prediction: This Will Be Alphabet's Stock Price by the End of 2027",
         "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWdiSllpQ1hOMGsxU24xU0YwZy1IbHNoZEN5eHFkSEFXSXJUcmk5OVdhdXkxYzhQc19BRVFLLUttWkQxZUZoaVJ5LV9HSWJJNnpNdDhOOXRBZzhtMkhkUkc1RkgxWUNMdkV5VHFTSngyV1dfWEthTHduX0pVeXRtcUs1MndmZHNVeW5oV0ZjSFlCVzJ1cjRZZTh6QQ?oc=5",
-        "date": "12/09 03:42"
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOb2ZlQUpnMWxMck1iTFhxUUFjdFhicmRIUzBlNDgzdGtLVzBJVGZ1c2VxMTBtSUF4MDNPanpBSkVmWWVsaWxLcDlCM0dwOGhnQjFXUDJPV3R3b0JDcGREMXJwRzh0R0xESmV0N0FjVXVXa0hXX05BaU5UMkc3WVQyMzB4TlpOX1VQT3VGR3F0VktkQ2xEbGxHQzJ4UEhTOFdPU1I4?oc=5",
+        "date": "12/10 04:56"
       },
       {
-        "type": "negative",
-        "title": "Warren Buffett Admitted He Missed Out on Investing in Google Early. Alphabet Is Now Berkshire Hathaway's Fourth-Biggest Stock Holding.",
-        "publisher": "The Globe and Mail",
-        "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNam4waHpoRUtVNU52V2ZfV1BiWGRELUZKZGR6ZDkwZndpUGlURFFMTW9rVERWZDFVNG5MZnZqXzAyY2pyb1laQ1VReDB1bkd1cThSQUpwZmx4eW9DMHRJaURfN2tqOWxRM01kcjNjQmlhVGNIdy1XdjZaYUZQWnAwRjdFUXJBcUg3WnpuWFRqSW9QaTFkaEpvZ1RnOVVjb0NNMzJZZG8tVlp4emMtTVpaQUN0bF95SUlxM0lXNUJEcnpCby1Ta2daM3N5dWtPVGZKSjNEWXAtOHRBekc5Y1VTVGQwNi1QX0lySkdHSWNZZmRXRFdlLURtUnR0THBESDlsR0thckRIT1VDWUJvVXdFZGh6eVJiX0d6anNFQ19yc1Nkd1lWLUlldnIxRTZIOW93OVc5YlBRc3BQMlg3NXIwX1R3?oc=5",
-        "date": "12/09 19:05"
+        "type": "neutral",
+        "title": "31.4% of Berkshire's Portfolio Is Parked in 3 AI Stocks. Here's the One I'd Buy Today.",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdngxanVuTkI0US1ibkpPUDh3VTM2OUd1bHloa2w2eTVXZjl3M3Y5QnE0M1hacU9VNE92dUtUVG1TSTJWS05NY3F3dS1jeWRKVVdrdnBfWURBQkpsN1FnbEd3RkdvZ3UzS2ZQamxCay11WmdIRVNnU0x0NUQzc0xuWnBCZU1fMHo1OW9HT1JOUFlyNUg0WlA3ZU9jcEE1blVvbkdtTWFqaw?oc=5",
+        "date": "12/09 18:15"
       },
       {
         "type": "positive",
@@ -975,27 +975,20 @@
         "date": "12/08 02:23"
       },
       {
-        "type": "neutral",
-        "title": "Google Is Securing Anthropic’s Rent. Why Anthropic Is So Important to Google... and GOOGL Stock.",
-        "publisher": "Barchart.com",
-        "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOX2ZvQ1l5OHM5eGljUFdNOTBBbGpMaUhpQmZabXB4Slp0TTBSb2FtZ3JKYW1WdHJubkVfandhT1ljOC03Nmljc2xKWHpCekcyUHl1YTZHWWRId3c1UTJoMzNYMHlYQm4yQkJFRi02OXFuSkpMd1paeV93QXc0a09JT2ZMSjZTcTgwNVpoQkJkR0ExZE9qbkpoT1lxbGVaSFhzZU1SbExiQjNrSTFvT2V1QThNN0R4YWRJR2twWm0taUFHbk85Z1RLeWYyQk5heEU?oc=5",
-        "date": "12/08 21:30"
+        "type": "positive",
+        "title": "Why Jim Cramer Bought Alphabet Back and What Fueled Google Cloud’s Surge",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeWdiSllpQ1hOMGsxU24xU0YwZy1IbHNoZEN5eHFkSEFXSXJUcmk5OVdhdXkxYzhQc19BRVFLLUttWkQxZUZoaVJ5LV9HSWJJNnpNdDhOOXRBZzhtMkhkUkc1RkgxWUNMdkV5VHFTSngyV1dfWEthTHduX0pVeXRtcUs1MndmZHNVeW5oV0ZjSFlCVzJ1cjRZZTh6QQ?oc=5",
+        "date": "12/09 03:42"
       }
     ],
     "QCOM": [
       {
         "type": "neutral",
-        "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
-        "publisher": "Yahoo Finance",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzZWcUFrcjFraTdabHhpZmNvcjFvaTk1VEVPM05CSzh0el9nV19GeFpOck8yMldnaUhzeXJPcURIQUdzT25lRGJKbklIc1gtY0ZTX2dJOFM5aXJudFVkTjJobXR4U1JFQnc3WnBSN2JHMWJjTGFfdmNjbDFlLVIyQkdkTW8xc1NRMWQwb1lXX0VBbFNhOFpzcnp4N2JNS1Ri?oc=5",
-        "date": "12/09 05:09"
-      },
-      {
-        "type": "neutral",
-        "title": "Does Qualcomm Stock Have A Future?",
+        "title": "Should You Buy Qualcomm Stock Now Or Wait?",
         "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWklaZ0Rkb01WRHduejBmZmRUZFV6Y3c1OU5tbVhOMmZqeTF0RktXejByLWJ0UkE2R0lqRnRiaXl6WU1oSFVjVmpzZGJJTGc4UXo1Q3BVLUJCN1BGblFiTUU3MHlORjhtc2ZrZ3JsUHExTzFYYUtUMzAyN0xrdlhpMjY4dFFZcE1uYmVzSnpvVm5rSHYya054S2RR?oc=5",
-        "date": "11/27 20:24"
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVVFmdVhTUVpkQlMyTU9CT3JKQzgzOWdrY3hVeWJ1RzFpdUNWcmFocUN6cmZHZGx6NlIzVC1Iam9TN1hLRkhxT2c4UU56a1hFanZ1NEtTRExKOHltNUU3R0NtYzdEakduX3NhR3REaGtWNERVY1hORXNXRUxiUFFDRVpFazFkbUpxLWFSYWIxQnhBOEVOMks3UGxIdWpiOGRaSVAwTFVLQQ?oc=5",
+        "date": "12/10 00:21"
       },
       {
         "type": "negative",
@@ -1005,11 +998,18 @@
         "date": "12/07 23:12"
       },
       {
-        "type": "positive",
-        "title": "Qualcomm Stock Could Gain 25% as AI Demand Expands",
-        "publisher": "24/7 Wall St.",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb2lvbDZ0dkVjdlo1TnhzV09HY29kMmtCeUVwOU42Szk0SWxaZ2Z0WXpBRDlpTnFjXzgxcjl0Q0plVFZUTFNiMHlKb0lDUG1BR01wUW5Sc2ZoMUVucnJyeHpKR0N5Q2tBeGNITTFvdC04TkxFQ3JPeW5ZYW5jRTFGbGZOeEVUUlVPaWdMR3ZfSnR2U1VTMktRTA?oc=5",
-        "date": "12/08 22:03"
+        "type": "neutral",
+        "title": "Applied Materials vs. Qualcomm: Which Stock Is a Better Buy for 2027?",
+        "publisher": "The Motley Fool",
+        "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOS0NTdWlhNDF2c2I4ZWNFWng4aFctaUtOeU1PclpsOTdsUXpzdVdueTMzOW5kYTVSZ29vejFFNDBBeVJnbVBRaEdQc21xNzJpQXZNLWYyaTNlUWptWFpTLVk5RTQ3WlV1QjV3UWJuaXRZVlhTbUt6aUs3SWdLdGRDMmlVTFgzanpKZGFJLUpXM0UxU2VlaVBlWU45TkZ3VkVFXzItRE05aFd1dmJjLVRzcXZ3NkRUZEFUd0Yw?oc=5",
+        "date": "12/10 04:28"
+      },
+      {
+        "type": "neutral",
+        "title": "QUALCOMM (QCOM) Could Be 16% Undervalued As AI Data Center Hopes Build",
+        "publisher": "Yahoo Finance",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQQzZWcUFrcjFraTdabHhpZmNvcjFvaTk1VEVPM05CSzh0el9nV19GeFpOck8yMldnaUhzeXJPcURIQUdzT25lRGJKbklIc1gtY0ZTX2dJOFM5aXJudFVkTjJobXR4U1JFQnc3WnBSN2JHMWJjTGFfdmNjbDFlLVIyQkdkTW8xc1NRMWQwb1lXX0VBbFNhOFpzcnp4N2JNS1Ri?oc=5",
+        "date": "12/09 05:09"
       }
     ],
     "VRT": [
@@ -1022,6 +1022,13 @@
       },
       {
         "type": "neutral",
+        "title": "VRT 261211 215.00C (VRT261211C215000) Stock Options Chain | Quotes & News",
+        "publisher": "Moomoo",
+        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Qm42bnY1S2h4QmJ3TzZnYm04V2otR1RQU1BuRnNTVzFoVVFBekY3TFVJTzBZVVZ5eEhYUmQyUE0yVExNZlpFTTM4Wk9pMzJCajFtcnljYW53WHpZQzVz?oc=5",
+        "date": "12/10 02:46"
+      },
+      {
+        "type": "neutral",
         "title": "Vertiv Holdings Co. $VRT Stock Sold by CANADA LIFE ASSURANCE Co",
         "publisher": "InsuranceNewsNet",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFpoa1UxNFBDQ1A2VnlTMW8yYUV1MFNLaGE0UXFWM2dFVDF1aUVQQWtJY0I3eTlYdlVPa0RIU1RnN2h0cVBOdmhkcWhndjhBdWlQUk4zNld4V3lkdk4yU0lnbHNCUmlPUjE5b1ZGSkpVclMyNXVVMjRMTXJVZ09nX0hNUlpkeGtPTlIxRDQ5dGZYUmpGNmthZEVscXNodlZz?oc=5",
@@ -1029,17 +1036,10 @@
       },
       {
         "type": "neutral",
-        "title": "Can Vertiv Stock Double From Here?",
-        "publisher": "Trefis",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcVJzYVhqcDVvN2JHaHc2QjVrclhYTHFhcUFhTVFoanJ2OUtieGxWQmo0dzZVVzlzZmdITEo5Y2FMa3BqTjBhSEczZjQycjNrQnRyd0F0RTlBT2UydE9ZeUMyODg4eWhreHRNR1o1TlVxbFpPQlRyVUpaTXdtaEhXMlZGUEstSHctZ1BUa3BRaVVxQ2EwcmdkQw?oc=5",
-        "date": "12/09 02:25"
-      },
-      {
-        "type": "neutral",
-        "title": "VRT 261211 205.00P (VRT261211P205000) Stock Options Chain | Quotes & News",
-        "publisher": "Moomoo",
-        "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE54RG9tMUtILUZaTEU3bFplNHNuMVdoNEhIWVh2c2RSdEpMRnlsUnJLb2FpNVUyakhvRERjZUhCUDhsU1E5OWZNU3pSUlVqbjdRdFN3YmNZSEFhSnNBTm04?oc=5",
-        "date": "12/08 23:44"
+        "title": "What's Going On With Vertiv Stock Tuesday?",
+        "publisher": "Benzinga",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR3FLZlVLOFZEaEEtSldkVXIweWNOVl8wb1k4MThFZG1Dek1LYjhzdHlhdXo1akw1bG9yNnBYajVkM2FjM2Q2SFZnbjRXXzZQdnV1UHlmckU1MUJGMHJ0OUdXQjc4TElQYWVnLXdZUFFMcXcyXzE3emNPX2ZtaHZHbUhEcnpXb3NFbWREYTUyWms2RWViWjdvaDlsQWFSTDR4R2NN?oc=5",
+        "date": "12/08 22:11"
       }
     ]
   }
